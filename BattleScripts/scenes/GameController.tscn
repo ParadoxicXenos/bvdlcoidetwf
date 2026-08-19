@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://k63f6jthdcwv"]
+
+[ext_resource type="Script" uid="uid://c714u4ixw5bs" path="res://godot_script/GameController.gd" id="1_20ljv"]
+
+[node name="GameController" type="Node" unique_id=1320858036]
+script = ExtResource("1_20ljv")
+
+[node name="background" type="ColorRect" parent="." unique_id=1416059166]
+z_index = -5
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.415686, 0.643137, 0.411765, 1)
+
+[node name="current_ui_scene" type="Control" parent="." unique_id=1343619102]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
